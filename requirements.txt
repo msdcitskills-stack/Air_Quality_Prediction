@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+scikit-learn
+joblib
+streamlit-option-menu
+reportlab
+streamlit-autorefresh
